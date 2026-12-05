@@ -46,100 +46,151 @@
 
 <main id="main">
   <section class="hero">
-    <video class="hero-media" id="heroVideo" muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" data-src="assets/video/hero.mp4" aria-label="AAM Palace venue video"></video>
-    <button class="hero-play" id="heroPlay" type="button" aria-controls="heroVideo" aria-pressed="false">
-      <span aria-hidden="true">▶</span>
-      <span class="hero-play-label">Play venue video</span>
-    </button>
+    <video class="hero-media" id="heroVideo" src="assets/video/hero.mp4" muted autoplay loop playsinline preload="auto" aria-label="AAM Palace venue video"></video>
     <div class="wrap">
-      <div class="kicker"><span class="dot"></span> Premium • Fully Air Conditioned • Established 2025</div>
-      <h1>A Grand Luxury Marriage Palace in Ponneri</h1>
+      <div class="kicker"><span class="dot"></span><span>Established 2025</span><span class="sep">/</span><span>Premium</span><span class="sep">/</span><span>Fully Air-Conditioned</span></div>
+      <h1>Grand Luxury Marriage Palace in Ponneri.</h1>
       <div class="line"></div>
-      <p>Seating 1500 • Dining 500 • 4000 Guest Capacity — designed for big celebrations with calm comfort.</p>
-      <div class="row">
-        <a class="btn" href="contact.html">Book a Visit</a>
-        <a class="btn ghost" href="https://wa.me/919443336686">WhatsApp Now</a>
-        <a class="btn dark" href="gallery.html">View Gallery</a>
+      <p>Celebrate grand. Feel at home.</p>
+      <div class="row hero-actions">
+        <a class="btn" href="tel:+919443336686">Call Now</a>
+        <a class="btn whatsapp" href="https://wa.me/919443336686">WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section home-section palace-about" aria-labelledby="home-experience-title">
     <div class="wrap">
-      <div class="head"><h2>Quick Stats</h2><p class="sub">Fast trust signals.</p></div>
-      <div class="grid g4">
-        <div class="card stat"><div class="num">1000</div><div class="lbl">Seating Capacity</div></div>
-        <div class="card stat"><div class="num">400</div><div class="lbl">Dining Capacity</div></div>
-        <div class="card stat"><div class="num">17</div><div class="lbl">AC Rooms</div></div>
-        <div class="card stat"><div class="num">150</div><div class="lbl">Car Parking</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="grid g2">
-        <div class="card">
-          <h2 style="margin:0 0 8px">About AAM Palace</h2>
-          <p class="sub">TH Road, TV Puram, Ponneri — premium fully AC facility for large celebrations.</p>
-          <ul class="list">
-            <li>Ground: Dining • First: Main Hall • Second: Rooms</li>
-            <li>2 lifts • Wheelchair access • Generator backup</li>
-          </ul>
-          <div class="row" style="margin-top:14px">
-            <a class="btn" href="the-palace.html">Explore The Palace</a>
-            <a class="btn ghost" href="facilities.html">Amenities</a>
-          </div>
+      <div class="palace-about__grid">
+        <div class="palace-about__copy">
+          <p class="eyebrow">The AAM Palace experience</p>
+          <h2 id="home-experience-title">Every detail, under one roof</h2>
+          <p class="sub">AAM Palace brings the main hall, dining spaces and guest rooms together in one fully air-conditioned venue in Ponneri, keeping every part of your occasion comfortably connected.</p>
+          <p class="sub">See the palace in daylight and after dark, then plan an in-person visit when you are ready.</p>
         </div>
-        <div class="card">
-          <h2 style="margin:0 0 8px">Events Hosted</h2>
-          <p class="sub">Wedding • Reception • Engagement • Seemantham • Corporate</p>
-          <ul class="list">
-            <li>Grand stage + dining support</li>
-            <li>Comfort-first guest flow</li>
-          </ul>
-          <div class="row" style="margin-top:14px">
-            <a class="btn" href="events.html">View Events</a>
-            <a class="btn ghost" href="contact.html">Enquire Now</a>
-          </div>
+
+        <div class="home-palace-collage" role="group" aria-label="AAM Palace by day and night">
+          <a class="home-palace-collage__item home-palace-collage__item--day" href="assets/img/full/outer-day-1920.webp" data-open data-group="home-palace" data-full="assets/img/full/outer-day-1920.webp" data-thumb="assets/img/thumbs/outer-day-480.webp" data-cap="AAM Palace by day">
+            <img src="assets/img/thumbs/outer-day-800.webp" srcset="assets/img/thumbs/outer-day-480.webp 480w, assets/img/thumbs/outer-day-800.webp 800w, assets/img/full/outer-day-1920.webp 1920w" sizes="(max-width: 980px) 88vw, 42vw" width="800" height="400" loading="lazy" decoding="async" alt="Exterior of AAM Palace in daylight">
+            <!-- <span class="home-palace-collage__caption">By day</span> -->
+          </a>
+          <a class="home-palace-collage__item home-palace-collage__item--night" href="assets/img/full/outer-side-night-1920.webp" data-open data-group="home-palace" data-full="assets/img/full/outer-side-night-1920.webp" data-thumb="assets/img/thumbs/outer-side-night-480.webp" data-cap="AAM Palace at night">
+            <img src="assets/img/thumbs/outer-side-night-800.webp" srcset="assets/img/thumbs/outer-side-night-480.webp 480w, assets/img/thumbs/outer-side-night-800.webp 800w, assets/img/full/outer-side-night-1920.webp 1920w" sizes="(max-width: 980px) 68vw, 32vw" width="800" height="400" loading="lazy" decoding="async" alt="Illuminated exterior of AAM Palace at night">
+            <!-- <span class="home-palace-collage__caption">After dark</span> -->
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section home-section home-amenities" aria-labelledby="amenities-title">
     <div class="wrap">
-      <div class="head"><h2>Gallery Preview</h2><p class="sub">Click any image for full-screen preview.</p></div>
-      <div class="grid g4">
-        <a class="media" href="assets/img/full/outer-day-1920.webp" data-open data-group="home" data-full="assets/img/full/outer-day-1920.webp" data-thumb="assets/img/thumbs/outer-day-480.webp" data-cap="Exterior View">
-          <img src="assets/img/thumbs/outer-day-800.webp" srcset="assets/img/thumbs/outer-day-480.webp 480w, assets/img/thumbs/outer-day-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1020px) 50vw, 25vw" width="800" height="400" loading="lazy" decoding="async" alt="Exterior View">
+      <div class="home-amenities__head">
+        <div>
+          <span class="eyebrow">Made for effortless hosting</span>
+          <h2 id="amenities-title">Amenities</h2>
+        </div>
+        <a class="btn home-amenities__cta" href="facilities.html">Explore all amenities</a>
+      </div>
+
+      <div class="home-amenities__layout">
+        <figure class="home-amenities__visual">
+          <img src="assets/img/thumbs/inside-entrance-800.webp" srcset="assets/img/thumbs/inside-entrance-480.webp 480w, assets/img/thumbs/inside-entrance-800.webp 800w, assets/img/full/inside-entrance-1920.webp 1920w" sizes="(max-width: 980px) calc(100vw - 36px), 38vw" width="800" height="450" loading="lazy" decoding="async" alt="Ornate entrance lobby at AAM Palace">
+          <figcaption>
+            <span>Purposeful comfort</span>
+            <strong>Every detail, ready for your celebration.</strong>
+          </figcaption>
+        </figure>
+
+        <div class="home-amenities__grid" aria-label="Featured amenities">
+          <article class="home-amenities__item"><span>01</span><strong>Fully Air-Conditioned</strong></article>
+          <article class="home-amenities__item"><span>02</span><strong>2 × 15-Passenger Lifts</strong></article>
+          <article class="home-amenities__item"><span>03</span><strong>18 Guest Rooms</strong></article>
+          <article class="home-amenities__item"><span>04</span><strong>Bride &amp; Groom Rooms</strong></article>
+          <article class="home-amenities__item"><span>05</span><strong>Floor-wise Restrooms</strong></article>
+          <article class="home-amenities__item"><span>06</span><strong>200 Car Parking</strong></article>
+          <article class="home-amenities__item"><span>07</span><strong>Large Bike Parking</strong></article>
+          <article class="home-amenities__item"><span>08</span><strong>Generator Backup</strong></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-section" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="head home-head"><div><span class="eyebrow">One venue, every occasion</span><h2 id="events-title">Events</h2></div></div>
+      <div class="event-grid">
+        <article class="event-card">
+          <img src="assets/img/thumbs/stage-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Celebration stage at AAM Palace">
+          <div class="event-card__overlay"><h3>Wedding</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/hall-with-seating-1-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Grand hall at AAM Palace">
+          <div class="event-card__overlay"><h3>Reception</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/hall-with-seating-2-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Spacious event hall at AAM Palace">
+          <div class="event-card__overlay"><h3>Corporate Events</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/inside-entrance-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Indoor function space at AAM Palace">
+          <div class="event-card__overlay"><h3>Engagement</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/kovil-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Temple space at AAM Palace">
+          <div class="event-card__overlay"><h3>Seemantham</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/entrance-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Celebration entrance at AAM Palace">
+          <div class="event-card__overlay"><h3>Baby Shower</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/hall-with-seating-7-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Decorated hall at AAM Palace">
+          <div class="event-card__overlay"><h3>Puberty Function</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="event-card">
+          <img src="assets/img/thumbs/outer-side-eve-1-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="AAM Palace during an evening celebration">
+          <div class="event-card__overlay"><h3>Birthday Function</h3><a href="gallery.html">View Gallery <span aria-hidden="true">→</span></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-section section--tint" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="head home-head"><div><span class="eyebrow">See the venue</span><h2 id="gallery-title">Gallery Preview</h2></div></div>
+      <div class="gallery-preview-grid">
+        <a class="media gallery-feature" href="assets/img/full/outer-day-1920.webp" data-open data-group="home" data-full="assets/img/full/outer-day-1920.webp" data-thumb="assets/img/thumbs/outer-day-480.webp" data-cap="Day View">
+          <img src="assets/img/thumbs/outer-day-800.webp" srcset="assets/img/thumbs/outer-day-480.webp 480w, assets/img/thumbs/outer-day-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1180px) calc(50vw - 27px), 563px" width="800" height="400" loading="lazy" decoding="async" alt="AAM Palace day view">
+          <span class="media-caption">Day View</span>
         </a>
-        <a class="media" href="assets/img/full/hall-with-seating-6-1920.webp" data-open data-group="home" data-full="assets/img/full/hall-with-seating-6-1920.webp" data-thumb="assets/img/thumbs/hall-with-seating-6-480.webp" data-cap="Main Hall">
-          <img src="assets/img/thumbs/hall-with-seating-6-800.webp" srcset="assets/img/thumbs/hall-with-seating-6-480.webp 480w, assets/img/thumbs/hall-with-seating-6-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1020px) 50vw, 25vw" width="800" height="534" loading="lazy" decoding="async" alt="Main Hall">
+        <a class="media gallery-feature" href="assets/img/full/outer-side-night-1920.webp" data-open data-group="home" data-full="assets/img/full/outer-side-night-1920.webp" data-thumb="assets/img/thumbs/outer-side-night-480.webp" data-cap="Night View">
+          <img src="assets/img/thumbs/outer-side-night-800.webp" srcset="assets/img/thumbs/outer-side-night-480.webp 480w, assets/img/thumbs/outer-side-night-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1180px) calc(50vw - 27px), 563px" width="800" height="400" loading="lazy" decoding="async" alt="AAM Palace night view from the side">
+          <span class="media-caption">Night View</span>
         </a>
-        <a class="media" href="assets/img/full/stage-1920.webp" data-open data-group="home" data-full="assets/img/full/stage-1920.webp" data-thumb="assets/img/thumbs/stage-480.webp" data-cap="Stage Setup">
-          <img src="assets/img/thumbs/stage-800.webp" srcset="assets/img/thumbs/stage-480.webp 480w, assets/img/thumbs/stage-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1020px) 50vw, 25vw" width="800" height="534" loading="lazy" decoding="async" alt="Stage Setup">
+        <a class="media gallery-feature" href="assets/img/full/stage-1920.webp" data-open data-group="home" data-full="assets/img/full/stage-1920.webp" data-thumb="assets/img/thumbs/stage-480.webp" data-cap="Complete Stage View">
+          <img src="assets/img/thumbs/stage-800.webp" srcset="assets/img/thumbs/stage-480.webp 480w, assets/img/thumbs/stage-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1180px) calc(50vw - 27px), 563px" width="800" height="534" loading="lazy" decoding="async" alt="Complete stage view">
+          <span class="media-caption">Complete Stage View</span>
         </a>
-        <a class="media" href="assets/img/full/dining-area-2-1920.webp" data-open data-group="home" data-full="assets/img/full/dining-area-2-1920.webp" data-thumb="assets/img/thumbs/dining-area-2-480.webp" data-cap="Dining Area">
-          <img src="assets/img/thumbs/dining-area-2-800.webp" srcset="assets/img/thumbs/dining-area-2-480.webp 480w, assets/img/thumbs/dining-area-2-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1020px) 50vw, 25vw" width="800" height="450" loading="lazy" decoding="async" alt="Dining Area">
+        <a class="media gallery-feature" href="assets/img/full/hall-with-seating-9-1920.webp" data-open data-group="home" data-full="assets/img/full/hall-with-seating-9-1920.webp" data-thumb="assets/img/thumbs/hall-with-seating-9-480.webp" data-cap="Grand Hall View">
+          <img src="assets/img/thumbs/hall-with-seating-9-800.webp" srcset="assets/img/thumbs/hall-with-seating-9-480.webp 480w, assets/img/thumbs/hall-with-seating-9-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1180px) calc(50vw - 27px), 563px" width="800" height="534" loading="lazy" decoding="async" alt="Full hall view showing the seating layout">
+          <span class="media-caption">Grand Hall View</span>
         </a>
       </div>
-      <div style="margin-top:16px" class="row">
+      <div class="row gallery-preview__action">
         <a class="btn" href="gallery.html">View Full Gallery</a>
-        <a class="btn ghost" href="contact.html">Get Directions</a>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="site-cta" aria-labelledby="celebration-title">
     <div class="wrap">
-      <div class="banner">
-        <h3>Plan Your Grand Celebration at AAM Palace</h3>
-        <p>Big capacity. Fully AC. Smooth logistics.</p>
-        <div class="row">
+      <div class="site-cta__inner">
+        <div><span class="eyebrow">Your date. Your celebration.</span><h2 id="celebration-title">Plan Your Grand Celebration at AAM Palace</h2></div>
+        <div class="site-cta__actions">
           <a class="btn" href="tel:+919443336686">Call Now</a>
-          <a class="btn ghost" href="https://wa.me/919443336686">WhatsApp</a>
-          <a class="btn dark" href="contact.html">Enquiry</a>
+          <a class="btn whatsapp" href="https://wa.me/919443336686">WhatsApp</a>
+          <a class="btn dark" href="gallery.html">View Gallery</a>
         </div>
       </div>
     </div>
@@ -153,7 +204,7 @@
         <div>
           <h4>AAM Palace</h4>
           <div class="about">
-            A grand luxury marriage palace in Ponneri — fully air-conditioned hall, dining, and rooms for large celebrations.
+            Grand luxury marriage palace in Ponneri.<br>Established 2025 · Premium · Fully Air-Conditioned.
           </div>
         </div>
         <div>
@@ -163,16 +214,18 @@
             <a href="facilities.html">Amenities</a>
             <a href="events.html">Events</a>
             <a href="gallery.html">Gallery</a>
-            <a href="contact.html">Location</a>
-            <a href="contact.html">Enquiry</a>
+            <a href="contact.html">Contact</a>
           </div>
         </div>
         <div>
           <h4>Contact</h4>
           <div class="contact">
-            <div>Phone: <b><a href="tel:+919443336686">+919443336686</a></b></div>
-            <div>WhatsApp: <b><a href="https://wa.me/919443336686">Chat on WhatsApp</a></b></div>
+            <div>Phone: <b><a href="tel:+919443336686">+91 94433 36686</a></b></div>
             <div>Email: <b><a href="mailto:aampalace@hotmail.com">aampalace@hotmail.com</a></b></div>
+            <div class="footer-actions">
+              <a class="footer-action footer-action--call" href="tel:+919443336686">Call</a>
+              <a class="footer-action footer-action--whatsapp" href="https://wa.me/919443336686">WhatsApp</a>
+            </div>
           </div>
         </div>
       </div>
@@ -183,12 +236,158 @@
     <div class="wrap">
       <div class="bottom-row">
         <div>© 2025 AAM Palace | Ponneri</div>
-        <div class="tagline">Fast hero + real enquiries via WhatsApp.</div>
+        <div class="tagline">Celebrate grand. Feel at home.</div>
       </div>
     </div>
   </div>
 </footer>
 
+<style>
+  .home-amenities {
+    background: linear-gradient(180deg, #f7f0e3 0%, #f4efe7 100%);
+    border-top: 1px solid rgba(115, 87, 32, 0.12);
+    border-bottom: 1px solid rgba(115, 87, 32, 0.12);
+  }
+
+  .home-amenities__head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .home-amenities__head h2 {
+    margin: 0.35rem 0 0;
+    color: #1d1a17;
+    font-size: clamp(2rem, 3vw, 3rem);
+    line-height: 1.1;
+  }
+
+  .home-amenities__cta {
+    white-space: nowrap;
+  }
+
+  .home-amenities__layout {
+    display: grid;
+    grid-template-columns: minmax(290px, 0.9fr) minmax(0, 1.4fr);
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+    align-items: stretch;
+  }
+
+  .home-amenities__visual {
+    position: relative;
+    margin: 0;
+    min-height: 360px;
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: 0 24px 42px rgba(36, 25, 16, 0.08);
+  }
+
+  .home-amenities__visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .home-amenities__visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(18, 13, 8, 0.06), rgba(18, 13, 8, 0.68));
+  }
+
+  .home-amenities__visual figcaption {
+    position: absolute;
+    left: 1.5rem;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 1;
+    color: #fff;
+  }
+
+  .home-amenities__visual figcaption span {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #f3d98d;
+  }
+
+  .home-amenities__visual figcaption strong {
+    display: block;
+    max-width: 18rem;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(1.35rem, 2vw, 2rem);
+    line-height: 1.15;
+    color: #fff;
+  }
+
+  .home-amenities__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .home-amenities__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 128px;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid rgba(141, 111, 59, 0.2);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.68);
+    box-shadow: 0 14px 30px rgba(86, 65, 28, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .home-amenities__item:hover {
+    transform: translateY(-2px);
+    border-color: rgba(141, 111, 59, 0.38);
+    box-shadow: 0 20px 34px rgba(86, 65, 28, 0.08);
+  }
+
+  .home-amenities__item span {
+    color: #9d6f2c;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .home-amenities__item strong {
+    color: #1f1d1b;
+    font-size: clamp(1rem, 1.2vw, 1.3rem);
+    line-height: 1.35;
+    font-weight: 700;
+  }
+
+  @media (max-width: 980px) {
+    .home-amenities__head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .home-amenities__layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .home-amenities__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .home-amenities__visual {
+      min-height: 280px;
+    }
+  }
+</style>
 <script src="assets/aam.min.js" defer></script>
 </body>
 </html>
